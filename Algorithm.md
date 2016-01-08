@@ -7,7 +7,7 @@
 * 2일차
  * 배열
  * 비트연산
- * 나머지연산
+ * [나머지연산](https://github.com/gangseok514/Note/wiki/%EB%82%98%EB%A8%B8%EC%A7%80-%EC%97%B0%EC%82%B0)
  * 구간합
 * 3일차
  * 재귀함수
