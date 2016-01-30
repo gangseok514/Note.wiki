@@ -25,6 +25,7 @@
   * 기본
     * [숫자카드](https://www.acmicpc.net/problem/10815) : 10815
     * [숫자카드2](https://www.acmicpc.net/problem/10816) : 10816
+    * [연속합](https://www.acmicpc.net/problem/1912) : 1912
     * [2007년](https://www.acmicpc.net/problem/1924) : 1924
     * [대표값](https://www.acmicpc.net/problem/2592) : 2592
     * [오르막길](https://www.acmicpc.net/problem/2846) : 2846
