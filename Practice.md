@@ -29,6 +29,7 @@
     * [2007년](https://www.acmicpc.net/problem/1924) : 1924
     * [대표값](https://www.acmicpc.net/problem/2592) : 2592
     * [오르막길](https://www.acmicpc.net/problem/2846) : 2846
+    * [파도반수열](https://www.acmicpc.net/problem/9461) : 9461(DP)
   * 구간합
     * [구간합 구하기4](https://www.acmicpc.net/problem/11659) : 11659
     * (중급) [나머지 합](https://www.acmicpc.net/problem/10986) : 10986
